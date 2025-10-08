@@ -7,4 +7,6 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     react()],
+
+    base: '/user-algoriza-internship2025--EXFS52--FE-byway-user/'
 })
